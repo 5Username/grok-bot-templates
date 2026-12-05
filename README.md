@@ -1,49 +1,49 @@
 # Grok Bot Templates
 
-Practical, ready-to-use **Grok Bot** agent templates focused on real operational value: inbox control, content drafting, research, security-style open-source briefs, calendar triage, and more.
-
-These are designed as **one-job agents** with clear outcomes, strong safety constraints (especially around sending/posting), and easy setup.
+Practical, high-leverage **Grok Bot** agent templates built for real operational value. One job per bot, strong safety constraints, and ready-to-paste prompts.
 
 ## Quick Start
 
 1. Create a new Grok Bot.
-2. Paste the full system/instructions prompt from the chosen template.
-3. Connect the suggested tools (Gmail, Calendar, X search, etc.) and set approvals as needed.
-4. Send the example first message to initialize.
-5. (Optional) Share as Template → review details → Publish public link if you want others to use a copy.
+2. Paste the full system/instructions prompt from the chosen template file.
+3. Connect suggested tools (Gmail, Calendar, search, etc.) and set approval rules.
+4. Send the example first message.
+5. Optionally share as a public template.
 
 ## Templates
 
 | Template | Ideal for | File |
 |----------|-----------|------|
-| Gmail Inbox Zero Sorter | Busy professionals drowning in email | [templates/gmail-inbox-zero.md](templates/gmail-inbox-zero.md) |
-| X Content / Thread Drafter | Creators & professionals posting on X | [templates/x-thread-drafter.md](templates/x-thread-drafter.md) |
-| Competitor & Market Research | Sales, strategy, founders | [templates/competitor-research.md](templates/competitor-research.md) |
-| Daily Public Security & OSINT Brief | Security practitioners, analysts, regionally focused users (East Africa emphasis) | [templates/daily-security-brief.md](templates/daily-security-brief.md) |
-| Calendar Triage Assistant | Anyone with a packed schedule | [templates/calendar-triage.md](templates/calendar-triage.md) |
-| Lead Qualification Helper | Sales / business development | [templates/lead-qualification.md](templates/lead-qualification.md) |
+| Gmail Inbox Zero Sorter | Inbox overload | [templates/gmail-inbox-zero.md](templates/gmail-inbox-zero.md) |
+| X Content / Thread Drafter | High-signal posting on X | [templates/x-thread-drafter.md](templates/x-thread-drafter.md) |
+| Competitor & Market Research | Strategy & sales | [templates/competitor-research.md](templates/competitor-research.md) |
+| Daily Public Security & OSINT Brief | Security / analysts (East Africa option) | [templates/daily-security-brief.md](templates/daily-security-brief.md) |
+| Calendar Triage Assistant | Crowded schedules | [templates/calendar-triage.md](templates/calendar-triage.md) |
+| Lead Qualification Helper | Inbound sales / BD | [templates/lead-qualification.md](templates/lead-qualification.md) |
+| **Daily Ops Checklist & Standup** | Daily prioritization & command of open loops | [templates/daily-ops-checklist.md](templates/daily-ops-checklist.md) |
+| **Meeting Prep Agent** | Arrive prepared | [templates/meeting-prep.md](templates/meeting-prep.md) |
+| **Kenya / East Africa Public Info Monitor** | Structured public monitoring | [templates/kenya-public-info-monitor.md](templates/kenya-public-info-monitor.md) |
+| **Decision Support Agent** | Better structured decisions | [templates/decision-support.md](templates/decision-support.md) |
 
-See also:
-- [setup/connectors-and-safety.md](setup/connectors-and-safety.md) — critical notes on approvals and never auto-acting
-- [examples/sample-outputs.md](examples/sample-outputs.md)
+## Safety First (applies to every template)
 
-## Safety First
-
-All templates enforce:
-- Never send email, post on X, modify calendars, or take irreversible actions without your explicit approval.
+- Never send email, post on X, create/edit calendar events, or take irreversible actions without your explicit approval.
 - Prefer concise, actionable output.
-- Stay within public / authorized data.
+- Stay within public or explicitly authorized data.
+- You remain fully responsible for final decisions and actions.
 
-You remain fully responsible for any actions taken after reviewing the bot's suggestions.
+See [setup/connectors-and-safety.md](setup/connectors-and-safety.md) for details.
+
+## Design Philosophy
+
+These templates prioritize:
+- **One clear job** per agent
+- Strong default safety constraints
+- Professional, direct voice suitable for operational and Kenyan/international professional contexts
+- Easy customization (voice examples, routines, focus areas)
 
 ## License
 
-MIT — use freely, modify, share. Attribution appreciated but not required.
+MIT. Use, modify, and share freely.
 
-## Notes
-
-- These prompts work best on current Grok Bot capabilities (tool use, connectors, routines).
-- Customize voice, location focus, or constraints to match your workflow.
-- For Kenya / East Africa users: the security brief is oriented toward public open-source reporting relevant to the region; adapt as needed.
-
-Built for practical daily use.
+Built for practical daily use. Feedback and improvements welcome.
